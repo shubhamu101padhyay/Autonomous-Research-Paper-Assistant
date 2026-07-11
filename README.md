@@ -35,6 +35,28 @@ The system is built on a robust, autonomous pipeline consisting of several key p
 
 ---
 
+## Repository Structure
+```text
+├── api/                   # FastAPI backend services
+├── streamlit_app/         # Streamlit frontend UI
+├── advanced_ml/           # Advanced ML & Orchestration Proof of Concepts
+├── docker-compose.yml     # Docker orchestration
+├── requirements.txt       # Project dependencies
+└── README.md              # Project documentation
+```
+
+## Advanced Machine Learning & Orchestration (Proof of Concepts)
+
+The `advanced_ml/` folder contains standard production-grade blueprints for:
+
+- **Apache Airflow:** Automating the data engineering pipeline (arXiv -> Chunks -> Vector/Graph DBs).
+- **BERTopic Modeling:** Deep semantic clustering to discover latent research topics from abstracts.
+- **Node2Vec Graph ML:** Generating dense node embeddings from the Neo4j topology for downstream ML tasks.
+
+These experimental modules are explicitly decoupled from the main lightweight FastAPI/Streamlit stack to isolate heavy GPU/compute workloads and keep the runtime efficient.
+
+---
+
 ## Setup & Installation
 
 ### Method 1: Docker Compose (Recommended)
