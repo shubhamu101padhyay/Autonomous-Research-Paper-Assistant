@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+requests
+pydantic
+python-dotenv
+neo4j
+chromadb
+sentence-transformers
+spacy
+transformers
+torch
+langchain
+langchain-openai
+langchain-anthropic
+langchain-google-genai
+PyMuPDF

@@ -1,0 +1,66 @@
+[2026-07-11 08:43:56] INFO      root:105 — Logging initialised | level=INFO | log_file=D:\shubham\JOB\Projects\LLM\logs\run_20260711_031356.log
+[2026-07-11 08:43:57] INFO      numexpr.utils:151 — Note: NumExpr detected 18 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+[2026-07-11 08:43:57] INFO      numexpr.utils:164 — NumExpr defaulting to 16 threads.
+[2026-07-11 08:43:57] INFO      api.routes.query_routes:16 — Initializing GraphRAGChain for FastAPI backend...
+[2026-07-11 08:43:57] INFO      src.components.rag_chain:330 — RAGChain init | top_k=5 | collection=research_papers | chroma_dir=D:\shubham\JOB\Projects\LLM\artifacts\chroma_db
+[2026-07-11 08:44:14] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:14] WARNING   huggingface_hub.utils._http:951 — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-07-11 08:44:14] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:15] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:15] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:15] INFO      sentence_transformers.base.model:1001 — Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+[2026-07-11 08:44:15] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:15] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:15] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:15] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+[2026-07-11 08:44:16] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:16] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:16] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:16] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:16] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+[2026-07-11 08:44:17] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:17] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:17] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+[2026-07-11 08:44:18] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+[2026-07-11 08:44:18] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+[2026-07-11 08:44:18] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+[2026-07-11 08:44:19] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:19] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:19] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:19] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:19] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:19] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:20] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:20] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:20] INFO      httpx:1025 — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-07-11 08:44:20] INFO      httpx:1025 — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[2026-07-11 08:44:21] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:21] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:21] INFO      httpx:1025 — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+[2026-07-11 08:44:21] INFO      src.components.rag_chain:276 — Embedding model 'sentence-transformers/all-MiniLM-L6-v2' loaded for retrieval.
+[2026-07-11 08:44:22] INFO      src.components.rag_chain:370 — Connected to ChromaDB | collection=research_papers | documents=817
+[2026-07-11 08:44:22] WARNING   src.components.rag_chain:203 — No API key found (OPENAI_API_KEY / ANTHROPIC_API_KEY / GOOGLE_API_KEY). Falling back to local HuggingFace model (google/flan-t5-base). Answers will be limited — set an API key for best quality.
+[2026-07-11 08:44:23] INFO      src.components.rag_chain:215 — Loading local HuggingFace model: google/flan-t5-base ...
+[2026-07-11 08:44:23] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/google/flan-t5-base/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:23] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/flan-t5-base/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:23] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/google/flan-t5-base/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:23] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/flan-t5-base/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/tokenizer_config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:23] INFO      httpx:1025 — HTTP Request: GET https://huggingface.co/api/models/google/flan-t5-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+[2026-07-11 08:44:24] INFO      httpx:1025 — HTTP Request: GET https://huggingface.co/api/models/google/flan-t5-base/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+[2026-07-11 08:44:24] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/google/flan-t5-base/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:24] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/flan-t5-base/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:25] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/google/flan-t5-base/resolve/main/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+[2026-07-11 08:44:25] INFO      httpx:1025 — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/flan-t5-base/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/generation_config.json "HTTP/1.1 200 OK"
+[2026-07-11 08:44:25] INFO      src.components.rag_chain:218 — LLM: local seq2seq | model=google/flan-t5-base
+[2026-07-11 08:44:25] INFO      src.components.rag_chain:344 — RAGChain ready | llm_provider=HuggingFace/google/flan-t5-base
+[2026-07-11 08:44:25] INFO      src.pipeline.graph_rag_pipeline:57 — Initializing NER Engine for query parsing...
+[2026-07-11 08:44:25] INFO      src.pipeline.graph_rag_pipeline:71 — GraphRAG connected to Neo4j.
+[2026-07-11 08:51:06] INFO      api.routes.query_routes:45 — API received query: define basics of this research paper
+[2026-07-11 08:51:06] INFO      src.pipeline.graph_rag_pipeline:137 — GraphRAG query: 'define basics of this research paper'
+[2026-07-11 08:51:06] INFO      src.components.rag_chain:399 — Retrieved 5 chunks | distances: [0.7133, 0.7487, 0.7593, 0.7603, 0.7623]
+[2026-07-11 08:51:28] INFO      src.components.ner_extractor:297 — spaCy NER engine loaded with 422 custom patterns.
+[2026-07-11 08:51:28] WARNING   src.pipeline.graph_rag_pipeline:79 — No entities found in query for Graph Search.
+[2026-07-11 08:52:53] INFO      api.routes.query_routes:45 — API received query: "What datasets are commonly used to evaluate Gradient Boosting models?"
+[2026-07-11 08:52:53] INFO      src.pipeline.graph_rag_pipeline:137 — GraphRAG query: '"What datasets are commonly used to evaluate Gradient Boosting models?"'
+[2026-07-11 08:52:53] INFO      src.components.rag_chain:399 — Retrieved 5 chunks | distances: [0.6043, 0.6161, 0.6208, 0.6226, 0.6321]
+[2026-07-11 08:52:53] WARNING   src.pipeline.graph_rag_pipeline:79 — No entities found in query for Graph Search.

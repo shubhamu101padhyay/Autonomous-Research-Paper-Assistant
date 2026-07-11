@@ -1,0 +1,2 @@
+[2026-07-11 07:25:05] INFO      root:105 — Logging initialised | level=INFO | log_file=D:\shubham\JOB\Projects\LLM\logs\run_20260711_015505.log
+[2026-07-11 07:25:14] INFO      src.components.ner_extractor:297 — spaCy NER engine loaded with 422 custom patterns.

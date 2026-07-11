@@ -1,0 +1,54 @@
+[2026-07-11 06:22:00] INFO      root:105 — Logging initialised | level=INFO | log_file=D:\shubham\JOB\Projects\LLM\logs\run_20260711_005200.log
+[2026-07-11 06:22:00] INFO      __main__:421 — DataTransformationPipeline init | limit=10 | skip_download=False
+[2026-07-11 06:22:00] INFO      __main__:545 — ============================================================
+[2026-07-11 06:22:00] INFO      __main__:546 — Data Transformation Pipeline — START
+[2026-07-11 06:22:00] INFO      __main__:547 — ============================================================
+[2026-07-11 06:22:00] INFO      __main__:438 — Loaded 473 paper records from metadata.
+[2026-07-11 06:22:00] INFO      __main__:442 — Limiting to first 10 papers for this run.
+[2026-07-11 06:22:00] INFO      __main__:555 — Papers to process: 10 (skipping 0 already done)
+[2026-07-11 06:22:00] INFO      __main__:461 — [1/10] Processing: 2607.08757 | Score Accuracy Along the Forward Diffusion Does Not Certify 
+[2026-07-11 06:22:05] INFO      numexpr.utils:151 — Note: NumExpr detected 18 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+[2026-07-11 06:22:05] INFO      numexpr.utils:164 — NumExpr defaulting to 16 threads.
+[2026-07-11 06:22:06] INFO      __main__:508 —   Produced 80 chunks (avg 789 chars each)
+[2026-07-11 06:22:06] INFO      __main__:376 — Saved 80 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:06] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:08] INFO      __main__:461 — [2/10] Processing: 2607.08756 | MulTTiPop: A Multitrack Transcription Dataset for Pop Music
+[2026-07-11 06:22:11] INFO      __main__:508 —   Produced 36 chunks (avg 854 chars each)
+[2026-07-11 06:22:11] INFO      __main__:376 — Saved 116 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:11] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:13] INFO      __main__:461 — [3/10] Processing: 2607.08754 | SLORR: Simple and Efficient In-Training Low-Rank Regularizat
+[2026-07-11 06:22:17] INFO      __main__:508 —   Produced 183 chunks (avg 838 chars each)
+[2026-07-11 06:22:17] INFO      __main__:376 — Saved 299 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:17] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:19] INFO      __main__:461 — [4/10] Processing: 2607.08746 | Dimensionality Reduction Meets Network Science: Sensemaking 
+[2026-07-11 06:22:23] INFO      __main__:508 —   Produced 35 chunks (avg 844 chars each)
+[2026-07-11 06:22:23] INFO      __main__:376 — Saved 334 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:23] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:25] INFO      __main__:461 — [5/10] Processing: 2607.08741 | ARDY: Autoregressive Diffusion with Hybrid Representation fo
+[2026-07-11 06:22:26] ERROR     __main__:477 —   Download failed for 2607.08741: [C:\Users\Shubham\anaconda3\Lib\urllib\request.py:613] Error: Network error downloading 'https://doi.org/10.1145/3811284': HTTP Error 403: Forbidden
+[2026-07-11 06:22:26] INFO      __main__:376 — Saved 334 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:26] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:28] INFO      __main__:461 — [6/10] Processing: 2607.08733 | Super Weights in LLMs and the Failure of Selective Training
+[2026-07-11 06:22:30] INFO      __main__:508 —   Produced 102 chunks (avg 828 chars each)
+[2026-07-11 06:22:30] INFO      __main__:376 — Saved 436 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:30] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:32] INFO      __main__:461 — [7/10] Processing: 2607.08725 | Pose-to-Biomechanics: Bridging 3D Human Pose Estimation and 
+[2026-07-11 06:22:35] INFO      __main__:508 —   Produced 81 chunks (avg 817 chars each)
+[2026-07-11 06:22:35] INFO      __main__:376 — Saved 517 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:35] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:37] INFO      __main__:461 — [8/10] Processing: 2607.08724 | Latent Memory Palace: Reasoning for Control as Autoregressiv
+[2026-07-11 06:22:56] INFO      __main__:508 —   Produced 116 chunks (avg 847 chars each)
+[2026-07-11 06:22:57] INFO      __main__:376 — Saved 633 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:22:57] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:22:59] INFO      __main__:461 — [9/10] Processing: 2607.08717 | Deep Learning for Joint Narrowband Interference Cancellation
+[2026-07-11 06:23:01] INFO      __main__:508 —   Produced 118 chunks (avg 837 chars each)
+[2026-07-11 06:23:01] INFO      __main__:376 — Saved 751 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:23:01] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:23:03] INFO      __main__:461 — [10/10] Processing: 2607.08711 | LTM: Large-scale Terrain Model for Wildfire-prone Landscapes
+[2026-07-11 06:23:09] INFO      __main__:508 —   Produced 66 chunks (avg 859 chars each)
+[2026-07-11 06:23:09] INFO      __main__:376 — Saved 817 chunks to D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:23:09] INFO      __main__:385 — Saved pickle: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.pkl
+[2026-07-11 06:23:09] INFO      __main__:587 — ============================================================
+[2026-07-11 06:23:09] INFO      __main__:588 — Data Transformation Pipeline — DONE | success=9 | failed=1 | total_chunks=817
+[2026-07-11 06:23:09] INFO      __main__:593 — Output: D:\shubham\JOB\Projects\LLM\artifacts\processed_chunks\chunked_data.json
+[2026-07-11 06:23:09] INFO      __main__:594 — ============================================================

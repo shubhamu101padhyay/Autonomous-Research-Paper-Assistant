@@ -1,0 +1,49 @@
+services:
+  # 1. Streamlit Frontend (Public Web Service)
+  - type: web
+    name: graphrag-frontend
+    env: docker
+    plan: free
+    dockerCommand: "streamlit run streamlit_app/app.py --server.port $PORT --server.address 0.0.0.0"
+    envVars:
+      - key: BACKEND_URL
+        fromService:
+          type: web
+          name: graphrag-backend
+          envVarKey: RENDER_EXTERNAL_URL
+
+  # 2. FastAPI Backend (Public Web Service)
+  - type: web
+    name: graphrag-backend
+    env: docker
+    plan: free
+    dockerCommand: "uvicorn api.main:app --host 0.0.0.0 --port $PORT"
+    disk:
+      name: chroma-data
+      mountPath: /app/artifacts
+      sizeGB: 1
+    envVars:
+      - key: OPENAI_API_KEY # (Optional) Swap with GROQ_API_KEY or ANTHROPIC_API_KEY
+        sync: false
+      - key: NEO4J_URI
+        # The backend communicates with the Neo4j private service via its internal Render URL
+        value: "bolt://neo4j-database:7687"
+      - key: NEO4J_USER
+        value: "neo4j"
+      - key: NEO4J_PASSWORD
+        sync: false
+
+  # 3. Neo4j Graph Database (Private Service)
+  # Deployed internally so it isn't exposed to the public internet
+  - type: pserv
+    name: neo4j-database
+    env: image
+    image:
+      imagePath: neo4j:latest
+    disk:
+      name: neo4j-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NEO4J_AUTH
+        sync: false

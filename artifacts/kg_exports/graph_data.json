@@ -1,0 +1,2527 @@
+{
+  "nodes": [
+    {
+      "entity_id": "PAPER::260708757",
+      "entity_type": "PAPER",
+      "name": "Score Accuracy Along the Forward Diffusion Does Not Certify Numerical Stability in Diffusion Sampling",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {
+        "arxiv_id": "2607.08757",
+        "abs_url": "https://arxiv.org/abs/2607.08757v1",
+        "primary_category": "stat.ML",
+        "published": "2026-07-09T17:55:52Z"
+      }
+    },
+    {
+      "entity_id": "AUTHOR::yiwei zhou",
+      "entity_type": "AUTHOR",
+      "name": "Yiwei Zhou",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "METHOD::diffusion",
+      "entity_type": "METHOD",
+      "name": "Diffusion",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::maruyama",
+      "entity_type": "METHOD",
+      "name": "Maruyama",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::accuracy",
+      "entity_type": "CONCEPT",
+      "name": "accuracy",
+      "source_arxiv_ids": [
+        "2607.08757",
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::dit",
+      "entity_type": "INSTITUTION",
+      "name": "DiT",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::ml 9 jul 2026",
+      "entity_type": "INSTITUTION",
+      "name": "ML] 9 Jul 2026",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::gelu",
+      "entity_type": "CONCEPT",
+      "name": "GELU",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::c since",
+      "entity_type": "AUTHOR",
+      "name": "C. Since",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::diffusion sampling",
+      "entity_type": "METHOD",
+      "name": "diffusion sampling",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::tweedie",
+      "entity_type": "INSTITUTION",
+      "name": "Tweedie",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::k ⊂b0",
+      "entity_type": "INSTITUTION",
+      "name": "K ⊂B(0",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::k k",
+      "entity_type": "INSTITUTION",
+      "name": "k = K",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::u the",
+      "entity_type": "INSTITUTION",
+      "name": "U the",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::euler",
+      "entity_type": "INSTITUTION",
+      "name": "Euler",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::evaluation",
+      "entity_type": "CONCEPT",
+      "name": "evaluation",
+      "source_arxiv_ids": [
+        "2607.08757",
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::ey",
+      "entity_type": "INSTITUTION",
+      "name": "E|Y",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::→∞",
+      "entity_type": "INSTITUTION",
+      "name": "→∞.",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::itˆo",
+      "entity_type": "INSTITUTION",
+      "name": "Itˆo",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::−→0",
+      "entity_type": "INSTITUTION",
+      "name": "−→0",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::z by",
+      "entity_type": "AUTHOR",
+      "name": "Z. By",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::−tj",
+      "entity_type": "METHOD",
+      "name": "−tj",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::≥λa k y1α −",
+      "entity_type": "INSTITUTION",
+      "name": "≥λa K |y|1+α −",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::yj ≥λa 4k y1α",
+      "entity_type": "INSTITUTION",
+      "name": "|Yj| ≥λa 4K |y|1+α",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::λa4",
+      "entity_type": "INSTITUTION",
+      "name": "λa/4",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::ey k",
+      "entity_type": "INSTITUTION",
+      "name": "E|Y (K",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::ddpm",
+      "entity_type": "METHOD",
+      "name": "DDPM",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::theorem 31",
+      "entity_type": "INSTITUTION",
+      "name": "Theorem 3.1",
+      "source_arxiv_ids": [
+        "2607.08757"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "PAPER::260708756",
+      "entity_type": "PAPER",
+      "name": "MulTTiPop: A Multitrack Transcription Dataset for Pop Music",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {
+        "arxiv_id": "2607.08756",
+        "abs_url": "https://arxiv.org/abs/2607.08756v1",
+        "primary_category": "cs.SD",
+        "published": "2026-07-09T17:55:33Z"
+      }
+    },
+    {
+      "entity_id": "AUTHOR::nathan pruyne",
+      "entity_type": "AUTHOR",
+      "name": "Nathan Pruyne",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "AUTHOR::benjamin stoler",
+      "entity_type": "AUTHOR",
+      "name": "Benjamin Stoler",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "AUTHOR::william chen",
+      "entity_type": "AUTHOR",
+      "name": "William Chen",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "AUTHOR::chienyu huang",
+      "entity_type": "AUTHOR",
+      "name": "Chien-yu Huang",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "AUTHOR::shinji watanabe",
+      "entity_type": "AUTHOR",
+      "name": "Shinji Watanabe",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "AUTHOR::chris donahue",
+      "entity_type": "AUTHOR",
+      "name": "Chris Donahue",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "DATASET::multtipop",
+      "entity_type": "DATASET",
+      "name": "MulTTiPop",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::william chen chienyu huang shinji watanabe",
+      "entity_type": "AUTHOR",
+      "name": "William Chen Chien-yu Huang Shinji Watanabe",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::carnegie mellon university",
+      "entity_type": "INSTITUTION",
+      "name": "Carnegie Mellon University",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::midi",
+      "entity_type": "METHOD",
+      "name": "MIDI",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::theorytab",
+      "entity_type": "INSTITUTION",
+      "name": "TheoryTab",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::midi",
+      "entity_type": "INSTITUTION",
+      "name": "MIDI",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::musicnet",
+      "entity_type": "INSTITUTION",
+      "name": "MusicNet",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::pop music youtube",
+      "entity_type": "INSTITUTION",
+      "name": "Pop Music (YouTube",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::midi beat",
+      "entity_type": "AUTHOR",
+      "name": "MIDI Beat",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::alignment piano",
+      "entity_type": "AUTHOR",
+      "name": "Alignment Piano",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::bass fig",
+      "entity_type": "AUTHOR",
+      "name": "Bass Fig",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::youtube",
+      "entity_type": "METHOD",
+      "name": "YouTube",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::youtube",
+      "entity_type": "INSTITUTION",
+      "name": "YouTube",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::• diverse",
+      "entity_type": "INSTITUTION",
+      "name": "• Diverse",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::popular music",
+      "entity_type": "INSTITUTION",
+      "name": "Popular Music",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::mcgillbillboard",
+      "entity_type": "INSTITUTION",
+      "name": "McGill-Billboard",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::popular melody and",
+      "entity_type": "INSTITUTION",
+      "name": "Popular Melody and",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::mirst500",
+      "entity_type": "METHOD",
+      "name": "MIR-ST500",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::popular singing voice",
+      "entity_type": "INSTITUTION",
+      "name": "Popular Singing Voice",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::table 1",
+      "entity_type": "METHOD",
+      "name": "Table 1",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::ids",
+      "entity_type": "METHOD",
+      "name": "IDs",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::metadata",
+      "entity_type": "AUTHOR",
+      "name": "Metadata",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::lakh multitrack midi",
+      "entity_type": "AUTHOR",
+      "name": "Lakh Multitrack MIDI",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::theorytab melodiesaudio",
+      "entity_type": "INSTITUTION",
+      "name": "TheoryTab Melodies/Audio",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::alignment ✅ human anchor beat selection",
+      "entity_type": "INSTITUTION",
+      "name": "Alignment ✅ Human Anchor Beat Selection",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::amt",
+      "entity_type": "INSTITUTION",
+      "name": "A.M.T",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::bar jam",
+      "entity_type": "AUTHOR",
+      "name": "Bar Jam",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::spameggs",
+      "entity_type": "METHOD",
+      "name": "SpamEggs",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::hooktheory",
+      "entity_type": "INSTITUTION",
+      "name": "HookTheory",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::the million song dataset",
+      "entity_type": "INSTITUTION",
+      "name": "the Million Song Dataset",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::rapidfuzz 3",
+      "entity_type": "METHOD",
+      "name": "RapidFuzz 3",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::audiomidi time alignment",
+      "entity_type": "INSTITUTION",
+      "name": "Audio-MIDI Time Alignment",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::ba",
+      "entity_type": "INSTITUTION",
+      "name": "|ba|",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::metric",
+      "entity_type": "CONCEPT",
+      "name": "metric",
+      "source_arxiv_ids": [
+        "2607.08756",
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::chroma",
+      "entity_type": "CONCEPT",
+      "name": "chroma",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::pearson",
+      "entity_type": "METHOD",
+      "name": "Pearson",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::melody",
+      "entity_type": "AUTHOR",
+      "name": "Melody",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::theorytab youtube",
+      "entity_type": "INSTITUTION",
+      "name": "TheoryTab YouTube",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::human alignment annotation",
+      "entity_type": "INSTITUTION",
+      "name": "Human Alignment Annotation",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::appendix a",
+      "entity_type": "AUTHOR",
+      "name": "Appendix A.",
+      "source_arxiv_ids": [
+        "2607.08756",
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::computer science electronic music",
+      "entity_type": "INSTITUTION",
+      "name": "Computer Science, Electronic Music",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::music technology",
+      "entity_type": "INSTITUTION",
+      "name": "Music Technology",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::amazon",
+      "entity_type": "INSTITUTION",
+      "name": "Amazon",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::dataset",
+      "entity_type": "INSTITUTION",
+      "name": "DATASET",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::method selected alignments selection rate",
+      "entity_type": "INSTITUTION",
+      "name": "Method Selected Alignments Selection Rate",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::dataset diversity",
+      "entity_type": "INSTITUTION",
+      "name": "Dataset Diversity",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::appendix b",
+      "entity_type": "AUTHOR",
+      "name": "Appendix B.",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::table 3",
+      "entity_type": "METHOD",
+      "name": "Table 3",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::table 4",
+      "entity_type": "METHOD",
+      "name": "Table 4",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::benchmark",
+      "entity_type": "CONCEPT",
+      "name": "benchmark",
+      "source_arxiv_ids": [
+        "2607.08756"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "PAPER::260708754",
+      "entity_type": "PAPER",
+      "name": "SLORR: Simple and Efficient In-Training Low-Rank Regularization",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {
+        "arxiv_id": "2607.08754",
+        "abs_url": "https://arxiv.org/abs/2607.08754v1",
+        "primary_category": "cs.LG",
+        "published": "2026-07-09T17:51:50Z"
+      }
+    },
+    {
+      "entity_id": "AUTHOR::david gonzálezmartínez",
+      "entity_type": "AUTHOR",
+      "name": "David González-Martínez",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "AUTHOR::shiwei liu",
+      "entity_type": "AUTHOR",
+      "name": "Shiwei Liu",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {
+        "affiliation": ""
+      }
+    },
+    {
+      "entity_id": "METHOD::slorr",
+      "entity_type": "METHOD",
+      "name": "SLORR",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::lowrank regularization",
+      "entity_type": "METHOD",
+      "name": "Low-Rank Regularization",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::planck institute for intelligent systems",
+      "entity_type": "INSTITUTION",
+      "name": "Planck Institute for Intelligent Systems",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::tübingen 3ellis institute tübingen 4tübingen",
+      "entity_type": "INSTITUTION",
+      "name": "Tübingen 3ELLIS Institute Tübingen 4Tübingen",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::lowrank",
+      "entity_type": "CONCEPT",
+      "name": "low-rank",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::gpu",
+      "entity_type": "INSTITUTION",
+      "name": "GPU",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::vit",
+      "entity_type": "METHOD",
+      "name": "ViT",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::llm",
+      "entity_type": "CONCEPT",
+      "name": "LLM",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::weight matrix",
+      "entity_type": "CONCEPT",
+      "name": "weight matrix",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::regularization",
+      "entity_type": "CONCEPT",
+      "name": "regularization",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::svd",
+      "entity_type": "CONCEPT",
+      "name": "SVD",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::stateful prior",
+      "entity_type": "INSTITUTION",
+      "name": "Stateful Prior",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::imagenet1k",
+      "entity_type": "METHOD",
+      "name": "ImageNet1K",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::w0 w1",
+      "entity_type": "INSTITUTION",
+      "name": "W0, W1",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::w0 ∈rdi×p and w1 ∈rp",
+      "entity_type": "METHOD",
+      "name": "W0 ∈RDi×P and W1 ∈RP",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::eckart",
+      "entity_type": "INSTITUTION",
+      "name": "Eckart",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::parameter",
+      "entity_type": "CONCEPT",
+      "name": "parameter",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::yang",
+      "entity_type": "AUTHOR",
+      "name": "Yang",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::lorita",
+      "entity_type": "INSTITUTION",
+      "name": "LoRITa",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::frobenius",
+      "entity_type": "AUTHOR",
+      "name": "Frobenius",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::li et al",
+      "entity_type": "AUTHOR",
+      "name": "Li et al",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::backpropagation",
+      "entity_type": "CONCEPT",
+      "name": "backpropagation",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::zimmer",
+      "entity_type": "AUTHOR",
+      "name": "Zimmer",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::frank",
+      "entity_type": "AUTHOR",
+      "name": "Frank",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::muon",
+      "entity_type": "AUTHOR",
+      "name": "Muon",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::gradient",
+      "entity_type": "CONCEPT",
+      "name": "gradient",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "METHOD::weight decay",
+      "entity_type": "METHOD",
+      "name": "weight decay",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::warmup",
+      "entity_type": "INSTITUTION",
+      "name": "warmup",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::uσv",
+      "entity_type": "INSTITUTION",
+      "name": "UΣV",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::i∥2",
+      "entity_type": "INSTITUTION",
+      "name": "i∥2",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::clarke",
+      "entity_type": "INSTITUTION",
+      "name": "Clarke",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::lowrankregularizertorchautograd",
+      "entity_type": "INSTITUTION",
+      "name": "LowRankRegularizer(torch.autograd",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::staticmethod",
+      "entity_type": "INSTITUTION",
+      "name": "@staticmethod",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::equation",
+      "entity_type": "INSTITUTION",
+      "name": "Equation",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::product3",
+      "entity_type": "INSTITUTION",
+      "name": "product3",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::polar express",
+      "entity_type": "INSTITUTION",
+      "name": "Polar Express",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::the polar express",
+      "entity_type": "INSTITUTION",
+      "name": "the Polar Express",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::σu ⊤uv",
+      "entity_type": "INSTITUTION",
+      "name": "ΣU ⊤UV",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::pytorch",
+      "entity_type": "INSTITUTION",
+      "name": "PyTorch",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "CONCEPT::adam",
+      "entity_type": "CONCEPT",
+      "name": "Adam",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "INSTITUTION::algorithm 1",
+      "entity_type": "INSTITUTION",
+      "name": "Algorithm 1",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "DATASET::imagenet",
+      "entity_type": "DATASET",
+      "name": "ImageNet",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "entity_id": "AUTHOR::appendix c proposition",
+      "entity_type": "AUTHOR",
+      "name": "Appendix C. Proposition",
+      "source_arxiv_ids": [
+        "2607.08754"
+      ],
+      "aliases": [],
+      "metadata": {}
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "edge_1bdf8b32",
+      "source_id": "AUTHOR::yiwei zhou",
+      "target_id": "PAPER::260708757",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_70bf88b0",
+      "source_id": "AUTHOR::c since",
+      "target_id": "PAPER::260708757",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_55fc0fd7",
+      "source_id": "AUTHOR::z by",
+      "target_id": "PAPER::260708757",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_232b6cd7",
+      "source_id": "PAPER::260708757",
+      "target_id": "CONCEPT::accuracy",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "Score Accuracy Along the Forward Diffusion Does Not Certify Numerical Stability ",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_9d802c31",
+      "source_id": "PAPER::260708757",
+      "target_id": "METHOD::diffusion",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "1 Introduction In score-based diffusion models, the exact reverse-time process uses the true score st in its drift.",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_0ec988fe",
+      "source_id": "PAPER::260708757",
+      "target_id": "CONCEPT::gelu",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "The same obstruction persists even within a fixed finite GELU architecture: boun",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_fe4f5830",
+      "source_id": "PAPER::260708757",
+      "target_id": "CONCEPT::parameter",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "For a learned score bst, we use the associated denoiser parameterization bDt(x) ",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_3af21dcd",
+      "source_id": "PAPER::260708757",
+      "target_id": "CONCEPT::evaluation",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "The separation therefore needs repeated evaluation.",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_56f53f8f",
+      "source_id": "PAPER::260708757",
+      "target_id": "METHOD::ids",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "Let Km = 2m and use the nested geometric grids t(Km) j = δ exp j Km log T δ\n\n, j = 0, .",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_76bdfc5e",
+      "source_id": "PAPER::260708757",
+      "target_id": "CONCEPT::metric",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "Let Km = 2m and use the nested geometric grids t(Km) j = δ exp j Km log T δ\n\n, j",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_fc5a4ddb",
+      "source_id": "PAPER::260708757",
+      "target_id": "METHOD::maruyama",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "(9) Initialize Y (Km) Km ∼pT and apply the Euler–Maruyama recursion (2) with the same field (3) on every grid.",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_98b9ce28",
+      "source_id": "PAPER::260708757",
+      "target_id": "METHOD::vit",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "Enlarging R can only decrease the on-path error bound, while the coercivity argument of Step 2 still applies with new constants.",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_67189ccc",
+      "source_id": "METHOD::diffusion",
+      "target_id": "CONCEPT::accuracy",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Score Accuracy Along the Forward Diffusion Does Not Certify Numerical Stability in Diffusion Sampling Yiwei Zhou∗ Abstra",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_b265487e",
+      "source_id": "METHOD::diffusion",
+      "target_id": "METHOD::diffusion sampling",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Score Accuracy Along the Forward Diffusion Does Not Certify Numerical Stability in Diffusion Sampling Yiwei Zhou∗ Abstra",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_51015a43",
+      "source_id": "CONCEPT::accuracy",
+      "target_id": "METHOD::diffusion sampling",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Score Accuracy Along the Forward Diffusion Does Not Certify Numerical Stability in Diffusion Sampling Yiwei Zhou∗ Abstra",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_bf885ecb",
+      "source_id": "METHOD::diffusion",
+      "target_id": "METHOD::maruyama",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Keywords: score-based diffusion models; reverse-time sampling; numerical stability; Euler– Maruyama discretization; Wass",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_87f87d25",
+      "source_id": "METHOD::maruyama",
+      "target_id": "CONCEPT::gelu",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "The same obstruction persists even within a fixed finite GELU architecture: bounded, globally Lipschitz denoisers can ha",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_9bec1097",
+      "source_id": "METHOD::ids",
+      "target_id": "CONCEPT::metric",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Let Km = 2m and use the nested geometric grids t(Km) j = δ exp j Km log T δ\n\n, j = 0, .",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_21c1552a",
+      "source_id": "METHOD::maruyama",
+      "target_id": "METHOD::ids",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "(18) On the nested geometric grids (9), the Euler–Maruyama discretization associated with bssafe has grid-uniform moment",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_01e14c84",
+      "source_id": "METHOD::maruyama",
+      "target_id": "CONCEPT::metric",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "(18) On the nested geometric grids (9), the Euler–Maruyama discretization associated with bssafe has grid-uniform moment",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_b42c7281",
+      "source_id": "CONCEPT::gelu",
+      "target_id": "CONCEPT::metric",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Globally bounded and globally Lipschitz denoisers represented by the same GELU architecture can have arbitrarily small o",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_43ccbb6f",
+      "source_id": "METHOD::maruyama",
+      "target_id": "CONCEPT::parameter",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "There exist one fixed scalar one-token adaLN-Zero DiT architecture, 11 a sequence of parameter values θm in this same ar",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_bd339a14",
+      "source_id": "METHOD::ids",
+      "target_id": "CONCEPT::parameter",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "There exist one fixed scalar one-token adaLN-Zero DiT architecture, 11 a sequence of parameter values θm in this same ar",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_3121a8cd",
+      "source_id": "CONCEPT::metric",
+      "target_id": "CONCEPT::parameter",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "There exist one fixed scalar one-token adaLN-Zero DiT architecture, 11 a sequence of parameter values θm in this same ar",
+      "source_arxiv_id": "2607.08757"
+    },
+    {
+      "edge_id": "edge_61b51223",
+      "source_id": "AUTHOR::nathan pruyne",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_fb3da8b8",
+      "source_id": "AUTHOR::benjamin stoler",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_2540d3fe",
+      "source_id": "AUTHOR::william chen",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_9ec6e68d",
+      "source_id": "AUTHOR::chienyu huang",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_01150b4d",
+      "source_id": "AUTHOR::shinji watanabe",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_0e46ea1d",
+      "source_id": "AUTHOR::chris donahue",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_a86e8f2e",
+      "source_id": "AUTHOR::william chen chienyu huang shinji watanabe",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_64d16b04",
+      "source_id": "AUTHOR::midi beat",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_f61dbf31",
+      "source_id": "AUTHOR::alignment piano",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_21d3d596",
+      "source_id": "AUTHOR::bass fig",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_2b2da7dd",
+      "source_id": "AUTHOR::metadata",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_52c2b1ab",
+      "source_id": "AUTHOR::lakh multitrack midi",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_a9a28dd7",
+      "source_id": "AUTHOR::bar jam",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_82870e4d",
+      "source_id": "AUTHOR::melody",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_755e725e",
+      "source_id": "AUTHOR::appendix a",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_95d602b9",
+      "source_id": "AUTHOR::appendix b",
+      "target_id": "PAPER::260708756",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_de7690f7",
+      "source_id": "PAPER::260708756",
+      "target_id": "DATASET::multtipop",
+      "relation": "EVALUATES_ON",
+      "confidence": 0.75,
+      "evidence": "MulTTiPop: A MULTITRACK TRANSCRIPTION DATASET FOR POP MUSIC Nathan Pruyne∗ Benjamin Stoler William Chen Chien-yu Huang Shinji Watanabe Chris Donahue Carnegie Mellon University ABSTRACT We present MulT",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_e427468c",
+      "source_id": "PAPER::260708756",
+      "target_id": "CONCEPT::evaluation",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "MulTTiPop: A MULTITRACK TRANSCRIPTION DATASET FOR POP MUSIC Nathan Pruyne∗ Benjamin Stoler William Chen Chien-yu Huang Shinji Watanabe Chris Donahue Carnegie Mellon University ABSTRACT We present MulT",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_bc20b583",
+      "source_id": "PAPER::260708756",
+      "target_id": "METHOD::midi",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "MulTTiPop: A MULTITRACK TRANSCRIPTION DATASET FOR POP MUSIC Nathan Pruyne∗ Benjamin Stoler William Chen Chien-yu Huang Shinji Watanabe Chris Donahue Carnegie Mellon University ABSTRACT We present MulT",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_3f72f126",
+      "source_id": "PAPER::260708756",
+      "target_id": "CONCEPT::evaluation",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "MulTTiPop: A MULTITRACK TRANSCRIPTION DATASET FOR POP MUSIC Nathan Pruyne∗ Benja",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_8bcce873",
+      "source_id": "PAPER::260708756",
+      "target_id": "METHOD::midi",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "To collect this dataset, we perform metadata-based matching on song segments from the Lakh MIDI and TheoryTab datasets, manually identify an anchor beat between the audio and MIDI, then use beat track",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_2bf40853",
+      "source_id": "PAPER::260708756",
+      "target_id": "METHOD::rapidfuzz 3",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "We calculate the Levenshtein distance between the TheoryTab and LMD-matched title and artist metadata using RapidFuzz 3 and filter only to near-identical title and artist fields, yielding 1,164 potent",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_1c1260c0",
+      "source_id": "PAPER::260708756",
+      "target_id": "CONCEPT::metric",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "To determine candidate alignments, we calculate a similarity metric between the ",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_c7f97cc8",
+      "source_id": "PAPER::260708756",
+      "target_id": "CONCEPT::chroma",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "As a baseline metric, we use chroma similarity and onset correlation between the",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_f96dc6b6",
+      "source_id": "PAPER::260708756",
+      "target_id": "METHOD::youtube",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "We expand on this methodology and identify three additional candidate anchor beats by incorporating melody annotations and YouTube audio data from the TheoryTab dataset: • Melody matching (melody): We",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_216145ed",
+      "source_id": "PAPER::260708756",
+      "target_id": "CONCEPT::benchmark",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "These results suggest that MulTTiPop is a challenging transcription benchmark wi",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_45fca266",
+      "source_id": "PAPER::260708756",
+      "target_id": "CONCEPT::accuracy",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "In some cases, these models are even able to track melody and vocal lines within",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_280fa987",
+      "source_id": "PAPER::260708756",
+      "target_id": "CONCEPT::adam",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "[2] Curtis Hawthorne, Andriy Stasyuk, Adam Roberts, Ian Simon, Cheng-Zhi Anna Hu",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_eafb7700",
+      "source_id": "CONCEPT::evaluation",
+      "target_id": "METHOD::midi",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "MulTTiPop: A MULTITRACK TRANSCRIPTION DATASET FOR POP MUSIC Nathan Pruyne∗ Benjamin Stoler William Chen Chien-yu Huang S",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_64129c54",
+      "source_id": "METHOD::midi",
+      "target_id": "METHOD::youtube",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "TheoryTab [6] contains original, fully-produced pop music audio, but only ∗Corresponding author: npruyne@cmu.edu Pop Mus",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_2b788457",
+      "source_id": "METHOD::midi",
+      "target_id": "METHOD::table 1",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "arXiv:2607.08756v1 [cs.SD] 9 Jul 2026 Dataset Music Genre Annotation Type Audio Type Size (Hours) Total Samples MusicNet",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_4e157dfa",
+      "source_id": "METHOD::midi",
+      "target_id": "METHOD::ids",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Specifically, the metadata contains YouTube video IDs and timestamps within the video for the audio that corresponds to ",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_195b694a",
+      "source_id": "METHOD::youtube",
+      "target_id": "METHOD::ids",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Specifically, the metadata contains YouTube video IDs and timestamps within the video for the audio that corresponds to ",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_e8232385",
+      "source_id": "METHOD::midi",
+      "target_id": "METHOD::rapidfuzz 3",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We calculate the Levenshtein distance between the TheoryTab and LMD-matched title and artist metadata using RapidFuzz 3 ",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_71280fa1",
+      "source_id": "METHOD::midi",
+      "target_id": "CONCEPT::metric",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "To determine candidate alignments, we calculate a similarity metric between the audio and MIDI, and select the beat with",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_528d8bf4",
+      "source_id": "METHOD::midi",
+      "target_id": "CONCEPT::chroma",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "As a baseline metric, we use chroma similarity and onset correlation between the time-warped MIDI and audio.",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_f8c12674",
+      "source_id": "CONCEPT::metric",
+      "target_id": "CONCEPT::chroma",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "As a baseline metric, we use chroma similarity and onset correlation between the time-warped MIDI and audio.",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_0e9f9e8d",
+      "source_id": "METHOD::midi",
+      "target_id": "METHOD::pearson",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We equally weight the cosine similarity between the MIDI and audio chroma, which detects strong harmonic matches with ti",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_2f2b57c2",
+      "source_id": "CONCEPT::chroma",
+      "target_id": "METHOD::pearson",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We equally weight the cosine similarity between the MIDI and audio chroma, which detects strong harmonic matches with ti",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_f8abb4da",
+      "source_id": "METHOD::youtube",
+      "target_id": "CONCEPT::chroma",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We expand on this methodology and identify three additional candidate anchor beats by incorporating melody annotations a",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_fc5d7bce",
+      "source_id": "METHOD::youtube",
+      "target_id": "CONCEPT::metric",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We then only evaluate beats with our base metric where |bk a −s| ≤10, assuming that the relative location of the correct",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_e0b859e7",
+      "source_id": "CONCEPT::evaluation",
+      "target_id": "METHOD::table 4",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "AMT MODEL EVALUATION We run two high-performing open weights transcription models—MT3 [10] and YourMT3+ [11]—and report ",
+      "source_arxiv_id": "2607.08756"
+    },
+    {
+      "edge_id": "edge_513c503b",
+      "source_id": "AUTHOR::appendix a",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_4d57adc9",
+      "source_id": "AUTHOR::david gonzálezmartínez",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_217dfe12",
+      "source_id": "AUTHOR::shiwei liu",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_9becf304",
+      "source_id": "AUTHOR::yang",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_db6a96b5",
+      "source_id": "AUTHOR::frobenius",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_76a455c6",
+      "source_id": "AUTHOR::li et al",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_f838001b",
+      "source_id": "AUTHOR::zimmer",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_0bb02269",
+      "source_id": "AUTHOR::frank",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_531052ef",
+      "source_id": "AUTHOR::muon",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_10847c47",
+      "source_id": "AUTHOR::appendix c proposition",
+      "target_id": "PAPER::260708754",
+      "relation": "WROTE",
+      "confidence": 1.0,
+      "evidence": "metadata",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_68695192",
+      "source_id": "PAPER::260708754",
+      "target_id": "METHOD::slorr",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "SLORR: Simple and Efficient In-Training Low-Rank Regularization David González-Martínez1,2,3,4 Shiwei Liu1,3,4 1Max Planck Institute for Intelligent Systems 2University of Tübingen 3ELLIS Institute Tü",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_62908cc6",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::accuracy",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "SLORR: Simple and Efficient In-Training Low-Rank Regularization David González-M",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_c96285d9",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::regularization",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "SLORR: Simple and Efficient In-Training Low-Rank Regularization David González-M",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_bb405c7f",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::svd",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "Existing training-time low-rank regularizers can improve compressibility, but they often require SVDs of large weight matrices, modify the model architecture (introducing additional trainable paramete",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_1be25352",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::parameter",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "Existing training-time low-rank regularizers can improve compressibility, but they often require SVDs of large weight matrices, modify the model architecture (introducing additional trainable paramete",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_5f8a202f",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::svd",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "Existing training-time low-rank regularizers can improve compressibility, but th",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_bfa92223",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::parameter",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "Existing training-time low-rank regularizers can improve compressibility, but th",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_3e73be5a",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::metric",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "To address these limitations, we introduce SLORR, a simple, stateless, and architecture-preserving framework for in-training low-rank regularization, instantiated with two main variants based on the H",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a40c5104",
+      "source_id": "PAPER::260708754",
+      "target_id": "METHOD::slorr",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "To address these limitations, we introduce SLORR, a simple, stateless, and architecture-preserving framework for in-training low-rank regularization, instantiated with two main variants based on the H",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_2ccf3c2d",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::regularization",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "To address these limitations, we introduce SLORR, a simple, stateless, and architecture-preserving framework for in-training low-rank regularization, instantiated with two main variants based on the H",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a2d0adb5",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::metric",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "To address these limitations, we introduce SLORR, a simple, stateless, and archi",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_7f3daaa2",
+      "source_id": "PAPER::260708754",
+      "target_id": "DATASET::imagenet",
+      "relation": "EVALUATES_ON",
+      "confidence": 0.75,
+      "evidence": "We first evaluate SLORR on ImageNet-1K across short-horizon continued training of ResNet-50, ViT-B/16, and ViT-L/16, and pretraining of ResNet-18, where SLORR induces compressibility while introducing",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a1a7e293",
+      "source_id": "PAPER::260708754",
+      "target_id": "METHOD::vit",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "We first evaluate SLORR on ImageNet-1K across short-horizon continued training of ResNet-50, ViT-B/16, and ViT-L/16, and pretraining of ResNet-18, where SLORR induces compressibility while introducing",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a7bbcbd0",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::llm",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "We further evaluate SLORR-Hoyer in LLM pretraining at 135M and 560M scales: SLOR",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_62d876bd",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::weight matrix",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "1 Introduction Low-rank factorization is a widely used approach for reducing the",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a7de7993",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::gradient",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "For both variants, the resulting approximations admit guarantees for the regular",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_c880b67a",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::accuracy",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "Other recent works, such as activation-aware methods [4, 17–20], introduce different ways of computing factors that can lead to better overall accuracy.",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_e1b181b7",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::backpropagation",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "While the method is SVD-free in theory, it is still impractical, requiring backp",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_86aebde5",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::llm",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "[24] propose a method to make models amenable to activation-aware methods (in particular, SVD-LLM [18]), but it is focused on very short-horizon post-training, while we focus on longer training period",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_e4b0c778",
+      "source_id": "PAPER::260708754",
+      "target_id": "METHOD::weight decay",
+      "relation": "USES",
+      "confidence": 0.75,
+      "evidence": "Here, we restrict our focus to explicit regularization techniques, typically formulated either as additional loss terms or as decoupled penalties applied outside the primary gradient update, analogous",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_c2a116e8",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::weight matrix",
+      "relation": "INTRODUCES",
+      "confidence": 0.7,
+      "evidence": "3 Our Framework For a weight matrix W ∈RI×O, we use U ∈RI×R, Σ ∈RR×R, V ∈RO×R to denote its thin SVD factors (W = UΣV ⊤), where R = rank(W ) ≤min(O, I).",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_9bb26485",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::lowrank",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "class LowRankRegularizer(torch.autograd.Function): @staticmethod def forward(ctx",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_c066171b",
+      "source_id": "PAPER::260708754",
+      "target_id": "CONCEPT::adam",
+      "relation": "DISCUSSES",
+      "confidence": 0.55,
+      "evidence": "In the case of Adam [39], one can also use a decoupled low-rank regularization t",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_b9c3d8ce",
+      "source_id": "CONCEPT::accuracy",
+      "target_id": "METHOD::slorr",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "SLORR: Simple and Efficient In-Training Low-Rank Regularization David González-Martínez1,2,3,4 Shiwei Liu1,3,4 1Max Plan",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_decd3093",
+      "source_id": "CONCEPT::accuracy",
+      "target_id": "CONCEPT::regularization",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "SLORR: Simple and Efficient In-Training Low-Rank Regularization David González-Martínez1,2,3,4 Shiwei Liu1,3,4 1Max Plan",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_beaeaf94",
+      "source_id": "METHOD::slorr",
+      "target_id": "CONCEPT::regularization",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "SLORR: Simple and Efficient In-Training Low-Rank Regularization David González-Martínez1,2,3,4 Shiwei Liu1,3,4 1Max Plan",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_fb1f6266",
+      "source_id": "CONCEPT::svd",
+      "target_id": "CONCEPT::parameter",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Existing training-time low-rank regularizers can improve compressibility, but they often require SVDs of large weight ma",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_0299c239",
+      "source_id": "CONCEPT::metric",
+      "target_id": "METHOD::slorr",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "To address these limitations, we introduce SLORR, a simple, stateless, and architecture-preserving framework for in-trai",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_4185286d",
+      "source_id": "CONCEPT::metric",
+      "target_id": "CONCEPT::regularization",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "To address these limitations, we introduce SLORR, a simple, stateless, and architecture-preserving framework for in-trai",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_dbb865c4",
+      "source_id": "METHOD::slorr",
+      "target_id": "METHOD::vit",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We first evaluate SLORR on ImageNet-1K across short-horizon continued training of ResNet-50, ViT-B/16, and ViT-L/16, and",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_fc132a43",
+      "source_id": "METHOD::slorr",
+      "target_id": "CONCEPT::llm",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We further evaluate SLORR-Hoyer in LLM pretraining at 135M and 560M scales: SLORR-trained compressed models preserve per",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_9911b7eb",
+      "source_id": "CONCEPT::regularization",
+      "target_id": "CONCEPT::svd",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Although direct spectral regularization can be effective [5, 6], large singular value decompositions (SVDs) are needed a",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_4ca8ad3d",
+      "source_id": "METHOD::slorr",
+      "target_id": "CONCEPT::svd",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "In particular, SLORR operates directly on the original weight matrices without altering the architecture, is SVD-free an",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a90b98f7",
+      "source_id": "METHOD::vit",
+      "target_id": "METHOD::imagenet1k",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "On ImageNet1K [11], we study short-horizon continued training of ResNet-50 [12], ViT-B/16, and ViT-L/16 [13], as well as",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_7e9c7be4",
+      "source_id": "CONCEPT::accuracy",
+      "target_id": "CONCEPT::svd",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "2.1 Inducing Low-Rank Parameters Since compressing layers by SVD truncation essentially amounts to truncating their sing",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_b92bc460",
+      "source_id": "CONCEPT::accuracy",
+      "target_id": "CONCEPT::parameter",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "2.1 Inducing Low-Rank Parameters Since compressing layers by SVD truncation essentially amounts to truncating their sing",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a2a611c6",
+      "source_id": "CONCEPT::svd",
+      "target_id": "CONCEPT::backpropagation",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "While the method is SVD-free in theory, it is still impractical, requiring backpropagation through long chains of matrix",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_44f0efcd",
+      "source_id": "CONCEPT::llm",
+      "target_id": "CONCEPT::svd",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "[24] propose a method to make models amenable to activation-aware methods (in particular, SVD-LLM [18]), but it is focus",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_53540450",
+      "source_id": "CONCEPT::regularization",
+      "target_id": "CONCEPT::gradient",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Here, we restrict our focus to explicit regularization techniques, typically formulated either as additional loss terms ",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_44cfcdc6",
+      "source_id": "CONCEPT::regularization",
+      "target_id": "METHOD::weight decay",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Here, we restrict our focus to explicit regularization techniques, typically formulated either as additional loss terms ",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_a01de0e3",
+      "source_id": "CONCEPT::gradient",
+      "target_id": "METHOD::weight decay",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Here, we restrict our focus to explicit regularization techniques, typically formulated either as additional loss terms ",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_aa15cc72",
+      "source_id": "METHOD::table 1",
+      "target_id": "CONCEPT::regularization",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "In Table 1, we compare relevant direct low-rank regularization methods.",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_49fca670",
+      "source_id": "CONCEPT::weight matrix",
+      "target_id": "CONCEPT::svd",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "3 Our Framework For a weight matrix W ∈RI×O, we use U ∈RI×R, Σ ∈RR×R, V ∈RO×R to denote its thin SVD factors (W = UΣV ⊤)",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_bc4ecdfa",
+      "source_id": "CONCEPT::backpropagation",
+      "target_id": "CONCEPT::gradient",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "We use the natural backpropagation rule, which corresponds to the minimum-Frobenius-norm element of the Clarke generaliz",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_c33abca7",
+      "source_id": "CONCEPT::lowrank",
+      "target_id": "CONCEPT::svd",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "class LowRankRegularizer(torch.autograd.Function): @staticmethod def forward(ctx, W, eps, steps=6): frob = torch.linalg.",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_1c792ca8",
+      "source_id": "CONCEPT::lowrank",
+      "target_id": "CONCEPT::gradient",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "class LowRankRegularizer(torch.autograd.Function): @staticmethod def forward(ctx, W, eps, steps=6): frob = torch.linalg.",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_de6704fe",
+      "source_id": "CONCEPT::svd",
+      "target_id": "CONCEPT::gradient",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "class LowRankRegularizer(torch.autograd.Function): @staticmethod def forward(ctx, W, eps, steps=6): frob = torch.linalg.",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_878b5cd0",
+      "source_id": "CONCEPT::regularization",
+      "target_id": "CONCEPT::adam",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "In the case of Adam [39], one can also use a decoupled low-rank regularization term, similar to Q3R [9]; see Algorithm 1",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_0dd7cc7d",
+      "source_id": "METHOD::slorr",
+      "target_id": "CONCEPT::gradient",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Polar Express has worst-case approximation guarantees, which can be used to provide guarantees on the values and gradien",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_79322e17",
+      "source_id": "CONCEPT::weight matrix",
+      "target_id": "CONCEPT::gradient",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "Note, however, that in a practical discretized optimization setting, the overall norm of the weight tends to increase (n",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_806994cf",
+      "source_id": "CONCEPT::accuracy",
+      "target_id": "METHOD::vit",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "6 0.0 0.2 0.4 0.6 0.8 1.0 Parameters ratio 0 25 50 75 ResNet-50 Uniform 0.0 0.2 0.4 0.6 0.8 1.0 Parameters ratio 0 25 50",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_79dcd316",
+      "source_id": "METHOD::slorr",
+      "target_id": "CONCEPT::parameter",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "6 0.0 0.2 0.4 0.6 0.8 1.0 Parameters ratio 0 25 50 75 ResNet-50 Uniform 0.0 0.2 0.4 0.6 0.8 1.0 Parameters ratio 0 25 50",
+      "source_arxiv_id": "2607.08754"
+    },
+    {
+      "edge_id": "edge_7c46d17c",
+      "source_id": "METHOD::vit",
+      "target_id": "CONCEPT::parameter",
+      "relation": "RELATED_TO",
+      "confidence": 0.5,
+      "evidence": "6 0.0 0.2 0.4 0.6 0.8 1.0 Parameters ratio 0 25 50 75 ResNet-50 Uniform 0.0 0.2 0.4 0.6 0.8 1.0 Parameters ratio 0 25 50",
+      "source_arxiv_id": "2607.08754"
+    }
+  ],
+  "stats": {
+    "nodes": 131,
+    "edges": 129,
+    "papers_processed": 3,
+    "relation_breakdown": {
+      "DISCUSSES": 22,
+      "EVALUATES_ON": 2,
+      "INTRODUCES": 11,
+      "RELATED_TO": 56,
+      "USES": 9,
+      "WROTE": 29
+    }
+  }
+}

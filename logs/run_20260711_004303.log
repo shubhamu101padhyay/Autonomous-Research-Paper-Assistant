@@ -1,0 +1,21 @@
+[2026-07-11 06:13:03] INFO      root:105 — Logging initialised | level=INFO | log_file=D:\shubham\JOB\Projects\LLM\logs\run_20260711_004303.log
+[2026-07-11 06:13:03] INFO      __main__:310 — DataIngestionPipeline initialised | categories=['cs.LG', 'cs.CL'] | max_results=500 | batch_size=100 | per_category_limit=250
+[2026-07-11 06:13:03] INFO      __main__:447 — ============================================================
+[2026-07-11 06:13:03] INFO      __main__:448 — Data Ingestion Pipeline — START
+[2026-07-11 06:13:03] INFO      __main__:449 — ============================================================
+[2026-07-11 06:13:03] INFO      __main__:340 — Starting fetch for category 'cs.LG'
+[2026-07-11 06:13:05] INFO      __main__:376 —   category='cs.LG' | batch=100 | new=100 | total_so_far=100
+[2026-07-11 06:13:09] INFO      __main__:376 —   category='cs.LG' | batch=100 | new=100 | total_so_far=200
+[2026-07-11 06:13:13] INFO      __main__:376 —   category='cs.LG' | batch=50 | new=50 | total_so_far=250
+[2026-07-11 06:13:13] INFO      __main__:393 — Finished category 'cs.LG' — collected 250 papers.
+[2026-07-11 06:13:13] INFO      __main__:464 — Cross-category dedup | category=cs.LG | unique_added=250 | running_total=250
+[2026-07-11 06:13:13] INFO      __main__:340 — Starting fetch for category 'cs.CL'
+[2026-07-11 06:13:14] INFO      __main__:376 —   category='cs.CL' | batch=100 | new=100 | total_so_far=100
+[2026-07-11 06:13:19] INFO      __main__:376 —   category='cs.CL' | batch=100 | new=100 | total_so_far=200
+[2026-07-11 06:13:23] INFO      __main__:376 —   category='cs.CL' | batch=50 | new=50 | total_so_far=250
+[2026-07-11 06:13:23] INFO      __main__:393 — Finished category 'cs.CL' — collected 250 papers.
+[2026-07-11 06:13:23] INFO      __main__:464 — Cross-category dedup | category=cs.CL | unique_added=223 | running_total=473
+[2026-07-11 06:13:23] INFO      __main__:417 — Metadata saved | path=D:\shubham\JOB\Projects\LLM\data\metadata.json | records=473
+[2026-07-11 06:13:23] INFO      __main__:489 — ============================================================
+[2026-07-11 06:13:23] INFO      __main__:490 — Data Ingestion Pipeline — DONE | total_papers=473
+[2026-07-11 06:13:23] INFO      __main__:493 — ============================================================

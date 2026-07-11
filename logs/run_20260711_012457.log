@@ -1,0 +1,27 @@
+[2026-07-11 06:54:57] INFO      root:105 — Logging initialised | level=INFO | log_file=D:\shubham\JOB\Projects\LLM\logs\run_20260711_012457.log
+[2026-07-11 06:54:57] INFO      __main__:331 — RelationExtractorPipeline init | paper_limit=3 | min_confidence=0.50
+[2026-07-11 06:54:57] INFO      __main__:365 — ============================================================
+[2026-07-11 06:54:57] INFO      __main__:366 — Relation Extractor Pipeline — START
+[2026-07-11 06:54:57] INFO      __main__:367 — ============================================================
+[2026-07-11 06:54:57] INFO      src.components.ner_extractor:375 — NERExtractorPipeline init | paper_limit=3
+[2026-07-11 06:54:57] INFO      src.components.ner_extractor:413 — ============================================================
+[2026-07-11 06:54:57] INFO      src.components.ner_extractor:414 — NER Extractor Pipeline — START
+[2026-07-11 06:54:57] INFO      src.components.ner_extractor:415 — ============================================================
+[2026-07-11 06:54:57] INFO      src.components.ner_extractor:398 — Loaded 817 chunks across 3 papers.
+[2026-07-11 06:54:57] INFO      src.components.ner_extractor:438 — [1/3] Extracting entities: 2607.08757 (80 chunks)
+[2026-07-11 06:55:01] INFO      src.components.ner_extractor:288 — spaCy NER engine loaded with 422 custom patterns.
+[2026-07-11 06:55:02] INFO      src.components.ner_extractor:438 — [2/3] Extracting entities: 2607.08756 (36 chunks)
+[2026-07-11 06:55:03] INFO      src.components.ner_extractor:438 — [3/3] Extracting entities: 2607.08754 (183 chunks)
+[2026-07-11 06:55:04] INFO      src.components.ner_extractor:466 — ============================================================
+[2026-07-11 06:55:04] INFO      src.components.ner_extractor:467 — NER Extractor Pipeline — DONE | total_entities=142 | AUTHOR=39 | CONCEPT=15 | DATASET=2 | INSTITUTION=62 | METHOD=21 | PAPER=3
+[2026-07-11 06:55:04] INFO      src.components.ner_extractor:472 — ============================================================
+[2026-07-11 06:55:04] INFO      __main__:388 — [1/3] Extracting relations: 2607.08757
+[2026-07-11 06:55:04] INFO      __main__:425 —   2607.08757 → running total edges: 34
+[2026-07-11 06:55:04] INFO      __main__:388 — [2/3] Extracting relations: 2607.08756
+[2026-07-11 06:55:04] INFO      __main__:425 —   2607.08756 → running total edges: 75
+[2026-07-11 06:55:04] INFO      __main__:388 — [3/3] Extracting relations: 2607.08754
+[2026-07-11 06:55:04] INFO      __main__:425 —   2607.08754 → running total edges: 139
+[2026-07-11 06:55:04] INFO      __main__:453 — Saved graph_data.json | {'nodes': 142, 'edges': 139, 'papers_processed': 3, 'relation_breakdown': {'DISCUSSES': 22, 'EVALUATES_ON': 2, 'INTRODUCES': 11, 'RELATED_TO': 56, 'USES': 9, 'WROTE': 39}}
+[2026-07-11 06:55:04] INFO      __main__:455 — ============================================================
+[2026-07-11 06:55:04] INFO      __main__:456 — Relation Extractor Pipeline — DONE | nodes=142 | edges=139
+[2026-07-11 06:55:04] INFO      __main__:460 — ============================================================

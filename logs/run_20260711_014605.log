@@ -1,0 +1,14 @@
+[2026-07-11 07:16:05] INFO      root:105 — Logging initialised | level=INFO | log_file=D:\shubham\JOB\Projects\LLM\logs\run_20260711_014605.log
+[2026-07-11 07:16:05] INFO      __main__:146 — ============================================================
+[2026-07-11 07:16:05] INFO      __main__:147 — Neo4j Knowledge Graph Construction — START
+[2026-07-11 07:16:05] INFO      __main__:148 — ============================================================
+[2026-07-11 07:16:05] INFO      __main__:158 — Loaded graph data from D:\shubham\JOB\Projects\LLM\artifacts\kg_exports\graph_data.json
+[2026-07-11 07:16:05] INFO      __main__:41 — Connecting to Neo4j at bolt://localhost:7687 as user 'neo4j'...
+[2026-07-11 07:16:06] INFO      numexpr.utils:151 — Note: NumExpr detected 18 cores but "NUMEXPR_MAX_THREADS" not set, so enforcing safe limit of 16.
+[2026-07-11 07:16:06] INFO      numexpr.utils:164 — NumExpr defaulting to 16 threads.
+[2026-07-11 07:16:10] ERROR     __main__:166 — Failed to build Knowledge Graph: [C:\Users\Shubham\anaconda3\Lib\site-packages\neo4j\_sync\io\_bolt_socket.py:380] Error: Failed to connect to Neo4j at bolt://localhost:7687. Ensure the database is running or check credentials in .env file. Details: Couldn't connect to localhost:7687 (resolved to ('[::1]:7687', '127.0.0.1:7687')):
+Failed to establish connection to ResolvedIPv6Address(('::1', 7687, 0, 0)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+Failed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [WinError 10061] No connection could be made because the target machine actively refused it)
+[2026-07-11 07:16:10] INFO      __main__:168 — ============================================================
+[2026-07-11 07:16:10] INFO      __main__:169 — Neo4j Knowledge Graph Construction — DONE
+[2026-07-11 07:16:10] INFO      __main__:170 — ============================================================
