@@ -138,3 +138,10 @@ class RAGChainError(ResearchPaperAssistantError):
 
 class ConfigurationError(ResearchPaperAssistantError):
     """Raised when a required config key is missing or malformed."""
+
+class GraphMLError(ResearchPaperAssistantError):
+    """Raised when Node2Vec graph embedding or recommendation lookup fails."""
+
+
+class TopicModelingError(ResearchPaperAssistantError):
+    """Raised when BERTopic fitting or topic lookup fails."""

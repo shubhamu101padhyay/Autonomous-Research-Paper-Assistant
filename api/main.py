@@ -17,6 +17,8 @@ def read_root():
 
 # To make the URL exact as requested (http://localhost:8000/ask), include it at root as well:
 app.include_router(query_router)
-
+from api.routes.insights_routes import router as insights_router
+# ...
+app.include_router(insights_router, prefix="/api")
 if __name__ == "__main__":
     uvicorn.run("api.main:app", host="0.0.0.0", port=8000, reload=True)
